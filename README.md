@@ -1,22 +1,27 @@
 # CCDV-P Learning Aid
 
-An offline study aid for the **Claude Certified Developer – Professional (CCDV-P)** exam. Each version is a single HTML file that needs no server, account or internet connection.
+An offline study aid for the **Claude Certified Developer – Professional (CCDV-P)** exam. It is a single HTML file that needs no server, account or internet connection.
 
 > This is an independent study aid, not an official exam resource. It is not affiliated with or endorsed by Anthropic.
 
-## Two versions
+## Which file to use
 
-| File | Questions | Use it for |
+**Use `CCDV-P Study Aid - MASTER.html`.** It holds every question, and a **Question set** filter at the top of its home page chooses what you study:
+
+| Question set | Questions | Use it for |
 |---|---|---|
-| `CCDV-P Study Aid - FULL.html` | 1,051 | Complete coverage of every learning point |
-| `CCDV-P Study Aid - ESSENTIAL.html` | 324 | Only the learning points most likely to decide an exam question |
+| **ESSENTIAL** (the default) | 324 | Only the learning points most likely to decide an exam question |
+| **FULL** | 1,051 | Complete coverage of every learning point |
 
-The essentials version holds exactly the same questions as the full version, filtered to those scoring 4 or 5 on the importance scale described below. Each version keeps its own progress.
+ESSENTIAL holds exactly the same questions as FULL, filtered to those scoring 4 or 5 on the importance scale described below. Subjects with no such question are hidden. Each set keeps its own progress, so you can switch between them freely.
+
+`CCDV-P Study Aid - FULL.html` and `CCDV-P Study Aid - ESSENTIAL.html` are the earlier single-set versions, kept for anyone already using them. Their progress carries over to the matching set in MASTER (see [Progress](#progress)).
 
 ## Getting started
 
-1. Download the HTML file you want: open it in the file list above and choose **Download raw file**. Alternatively, download the whole repository with **Code → Download ZIP**.
+1. Download `CCDV-P Study Aid - MASTER.html`: open it in the file list above and choose **Download raw file**. Alternatively, download the whole repository with **Code → Download ZIP**.
 2. Open the file in any modern browser by double-clicking it.
+3. Pick a question set at the top of the home page. The file remembers your choice.
 
 GitHub shows HTML files as source code, so the app only works once it is downloaded and opened locally.
 
@@ -53,8 +58,9 @@ The pass mark is **85%** per domain or quiz. That is a deliberate margin above t
 
 ## Progress
 
-Progress is saved in your browser's local storage. The FULL and ESSENTIAL files keep separate progress.
-- **Back it up or move it:** use **Progress ▾ → Export** to save a JSON file, and **Import** to restore it on another browser or machine.
+Progress is saved in your browser's local storage, separately for each question set. Answers, weak spots, quiz history and resets in one set never change the other, even for a question that's in both.
+- **Back it up or move it:** use **Progress ▾ → Export** to save the selected set's progress as `CCDV-P-ESSENTIAL-progress-<date>.json` or `CCDV-P-FULL-progress-<date>.json`. Use **Import** to restore it on another browser or machine. An import always goes back into the set it came from, switching to that set if needed.
+- **Coming from the FULL or ESSENTIAL file:** MASTER reads the same saved progress, so in Chrome or Edge your progress appears in the matching set straight away. If it doesn't (for example in Firefox), export from the old file and import into MASTER.
 - **Clearing browser data** also clears your progress, so export first.
 
 ## How the questions were built
@@ -65,7 +71,7 @@ Progress is saved in your browser's local storage. The FULL and ESSENTIAL files 
 - **Length parity:** correct answers are about the same length as the distractors, so the longest option isn't a giveaway.
 - **Principles over trivia:** questions test decisions and rules, not prices, token counts or model IDs.
 
-## Importance scoring (ESSENTIAL version)
+## Importance scoring (ESSENTIAL set)
 
 Every learning point was scored 1–5 on one question: *if a candidate didn't know this, how likely is it to cost them an exam question, and how many scenarios would it decide?*
 
@@ -77,7 +83,7 @@ Every learning point was scored 1–5 on one question: *if a candidate didn't kn
 | 2 | A product detail: a setting, field or command name, or a feature quirk |
 | 1 | An isolated fact with almost no decision content |
 
-The ESSENTIAL version contains the questions scoring 4 or 5. Subjects with no such question are left out of it.
+The ESSENTIAL set contains the questions scoring 4 or 5. Subjects with no such question are left out of it.
 
 ## Known gaps
 
