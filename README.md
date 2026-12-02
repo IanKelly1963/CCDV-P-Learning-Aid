@@ -15,7 +15,7 @@ An offline study aid for the **Claude Certified Developer – Professional (CCDV
 
 ESSENTIAL holds exactly the same questions as FULL, filtered to those scoring 4 or 5 on the importance scale described below. Subjects with no such question are hidden. Each set keeps its own progress, so you can switch between them freely.
 
-`CCDV-P Study Aid - FULL.html` and `CCDV-P Study Aid - ESSENTIAL.html` are the earlier single-set versions, kept for anyone already using them. Their progress carries over to the matching set in MASTER (see [Progress](#progress)).
+MASTER replaces the earlier separate files, `CCDV-P Study Aid - FULL.html` and `CCDV-P Study Aid - ESSENTIAL.html`. Progress saved in either of them carries over to the matching set in MASTER (see [Progress](#progress)).
 
 ## Getting started
 
@@ -60,7 +60,7 @@ The pass mark is **85%** per domain or quiz. That is a deliberate margin above t
 
 Progress is saved in your browser's local storage, separately for each question set. Answers, weak spots, quiz history and resets in one set never change the other, even for a question that's in both.
 - **Back it up or move it:** use **Progress ▾ → Export** to save the selected set's progress as `CCDV-P-ESSENTIAL-progress-<date>.json` or `CCDV-P-FULL-progress-<date>.json`. Use **Import** to restore it on another browser or machine. An import always goes back into the set it came from, switching to that set if needed.
-- **Coming from the FULL or ESSENTIAL file:** MASTER reads the same saved progress, so in Chrome or Edge your progress appears in the matching set straight away. If it doesn't (for example in Firefox), export from the old file and import into MASTER.
+- **Coming from the earlier FULL or ESSENTIAL file:** MASTER reads the same saved progress, so in Chrome or Edge your progress appears in the matching set straight away. If it doesn't (for example in Firefox), export from the old file and import into MASTER.
 - **Clearing browser data** also clears your progress, so export first.
 
 ## How the questions were built
